@@ -1,4 +1,4 @@
 |              | session state | applications state | persistent state  |
-|-------------:| -------------:| ------------------:| -----------------:|
+| ------------ | ------------- | ------------------ | ----------------- |
 | Beschreibung |               |                    |                   |
-| Beispiel     |               |                    |                   |
+| Beispiel     |               |                    |   auth data?      |
